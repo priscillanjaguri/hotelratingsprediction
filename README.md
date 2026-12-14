@@ -1,5 +1,7 @@
 # Dilli ka Zaika
 
+**Dilli ka Zaika** (दिल्ली का ज़ायका) means “The Taste of Delhi” in Hindi. It’s a restaurant rating predictor for Delhi and the surrounding National Capital Region (NCR).
+
 **How closely can we estimate a restaurant's rating before it has a single vote?**
 
 [![Dilli ka Zaika's restaurant rating form with New Delhi selected, a budget of ₹800 for two and an optional vote count](docs/preview.png)](https://dilli-ka-zaika.onrender.com/)
