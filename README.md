@@ -2,6 +2,10 @@
 
 **How closely can we estimate a restaurant's rating before it has a single vote?**
 
+[![Dilli ka Zaika's restaurant rating form with New Delhi selected, a budget of ₹800 for two and an optional vote count](docs/preview.png)](https://dilli-ka-zaika.onrender.com/)
+
+[Try the live demo](https://dilli-ka-zaika.onrender.com/) · If the app is asleep, it may take about a minute to open.
+
 I built Dilli ka Zaika to explore that question using Zomato data from New Delhi,
 Gurgaon, Noida and Faridabad. The app estimates a rating out of five from a
 restaurant's location, menu, prices and services. If you know the vote count,
