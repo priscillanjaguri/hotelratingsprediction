@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: dilli-ka-zaika
+    runtime: docker
+    plan: free
+    healthCheckPath: /_stcore/health
+    dockerfilePath: ./Dockerfile

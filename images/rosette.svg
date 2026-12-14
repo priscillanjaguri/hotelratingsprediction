@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="-160 -160 320 320">
+  <defs>
+    <g id="petal">
+      <path fill="#bf7029" fill-opacity=".24" d="M0-32C-8-57-34-67-19-99Q-4-122 0-148Q4-122 19-99C34-67 8-57 0-32Z"/>
+      <path d="M0-42Q-31-83 0-119Q31-83 0-42ZM0-62V-106"/>
+      <path fill="#ffc369" d="M0-76Q-8-88 0-96Q8-88 0-76Z"/>
+      <circle cy="-133" r="2"/>
+    </g>
+    <g id="quarter">
+      <use xlink:href="#petal"/>
+      <use xlink:href="#petal" transform="rotate(30)"/>
+      <use xlink:href="#petal" transform="rotate(60)"/>
+    </g>
+  </defs>
+  <g fill="none" stroke="#ffca71" stroke-width="1.3" opacity=".33">
+    <circle r="154"/><circle r="149" stroke-dasharray="1 5" stroke-width="3"/>
+    <use xlink:href="#quarter"/>
+    <use xlink:href="#quarter" transform="rotate(90)"/>
+    <use xlink:href="#quarter" transform="rotate(180)"/>
+    <use xlink:href="#quarter" transform="rotate(270)"/>
+    <circle r="32"/><circle r="27" stroke-dasharray="2 5" stroke-width="4"/>
+    <path d="M0-23 7-7 23 0 7 7 0 23-7 7-23 0-7-7Z"/>
+    <circle r="5" fill="#ffc369"/>
+  </g>
+</svg>

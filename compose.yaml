@@ -1,0 +1,28 @@
+x-tools: &tools
+  build:
+    context: .
+    target: tools
+  volumes:
+    - .:/workspace
+  profiles: [development]
+
+services:
+  web:
+    build:
+      context: .
+      target: web
+    ports:
+      - "127.0.0.1:8501:8501"
+  train:
+    <<: *tools
+    command: python train.py
+  mlflow:
+    <<: *tools
+    command: mlflow server --backend-store-uri sqlite:////workspace/mlflow.db --host 0.0.0.0 --port 5000
+    ports:
+      - "127.0.0.1:5000:5000"
+  notebook:
+    <<: *tools
+    command: jupyter lab --ip=0.0.0.0 --no-browser --port=8888
+    ports:
+      - "127.0.0.1:8888:8888"
