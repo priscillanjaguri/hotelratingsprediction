@@ -1,0 +1,22 @@
+name: Check Render app
+
+on:
+  schedule:
+    - cron: '3-59/10 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/keep-awake.yml']
+
+permissions: {}
+
+jobs:
+  check:
+    if: github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - name: Check Streamlit health
+        run: |
+          response=$(curl -fsS --max-time 90 --retry 1 https://dilli-ka-zaika.onrender.com/_stcore/health)
+          test "$response" = ok
